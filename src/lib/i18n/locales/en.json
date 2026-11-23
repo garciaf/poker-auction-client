@@ -83,6 +83,11 @@
     "submitBid": "Submit Bid",
     "startAuction": "Start auction round"
   },
+  "lobbyFull": {
+    "title": "The table is full",
+    "text": "A game takes up to {{max}} players and every seat is taken. Wait for the next game to join.",
+    "back": "Back"
+  },
   "messages": {
     "welcomeAuction": "Welcome to the great auction. Please choose a name before joining the lobby.",
     "gameStartsWhenReady": "The game starts when every player has confirmed",

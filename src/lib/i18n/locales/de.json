@@ -83,6 +83,11 @@
 		"submitBid": "Gebot abgeben",
 		"startAuction": "Auktionsrunde starten"
 	},
+	"lobbyFull": {
+		"title": "Der Tisch ist voll",
+		"text": "Ein Spiel hat höchstens {{max}} Spieler und alle Plätze sind besetzt. Warte auf das nächste Spiel, um beizutreten.",
+		"back": "Zurück"
+	},
 	"messages": {
 		"welcomeAuction": "Willkommen zur großen Auktion. Bitte wähle einen Namen, bevor du der Lobby beitrittst.",
 		"gameStartsWhenReady": "Das Spiel beginnt, wenn alle Spieler bestätigt haben",

@@ -2,7 +2,7 @@ import { goto, } from '$app/navigation';
 import { resolve } from '$app/paths';
 import { browser } from '$app/environment';
 import socket from '$lib/socket';
-import { playerStore, lotsStore, shopStore, updateJokerStatus, bonusStore, notifications, silentAuctionStore, tableStore, voteStore, setOpenAuction } from '$lib/stores/player';
+import { playerStore, lotsStore, shopStore, updateJokerStatus, bonusStore, notifications, silentAuctionStore, tableStore, voteStore, setOpenAuction, joinRefusedStore } from '$lib/stores/player';
 // @ts-ignore
 import { gameStore, loadingMessage } from '$lib/stores/player';
 
@@ -85,6 +85,14 @@ class LiveNavigation {
 
       goto(resolve('/waiting-room')); // ✅ SvelteKit navigation
   });
+
+    // The table is full: the game didn't seat this phone. Stop trying to get
+    // back into that lobby and say why.
+    socket?.on('join-refused', (data) => {
+      joinRefusedStore.set({ reason: data?.reason || 'full', max: data?.max || 8 });
+      socket?.leaveLobby();
+      goto(resolve('/lobby-full'));
+    });
 
     socket?.on('update-player', (data) => {
       console.log('Updating player data:', data);

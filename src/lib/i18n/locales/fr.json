@@ -84,6 +84,11 @@
     "submitBid": "Achète!",
     "startAuction": "Commencer les enchères"
   },
+  "lobbyFull": {
+    "title": "La table est complète",
+    "text": "Une partie se joue à {{max}} joueurs maximum et toutes les places sont prises. Attendez la prochaine partie pour rejoindre.",
+    "back": "Retour"
+  },
   "messages": {
     "welcomeAuction": "Bienvenue au poker sournois. Veuillez choisir un nom avant de rejoindre le lobby.",
     "gameStartsWhenReady": "La partie commence lorsque tous les joueurs ont confirmé",

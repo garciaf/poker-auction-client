@@ -154,6 +154,10 @@ export function updateJokerStatus(jokerKey: string, allowed: boolean) {
 
 export const isCardHidden = writable<boolean>(false);
 
+// The game turned this phone away ("join-refused"): why, and how many seats a game has.
+export interface JoinRefused { reason: string; max: number; }
+export const joinRefusedStore = writable<JoinRefused>({ reason: 'full', max: 8 });
+
 // Connection status store for UI feedback
 export interface ConnectionStatus {
   connected: boolean;
